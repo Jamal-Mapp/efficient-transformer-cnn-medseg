@@ -1,0 +1,17 @@
+name: transformer_cnn_medseg
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.2.0
+      - torchvision==0.17.1
+      - numpy==1.26.4
+      - matplotlib==3.8.0
+      - nibabel==5.2.1
+      - kaggle==1.6.14
+      - Pillow==10.2.0
+      - tqdm==4.66.2

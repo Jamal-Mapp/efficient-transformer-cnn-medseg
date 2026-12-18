@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Efficient Transformer-CNN Hybrid for 3D Medical Image Segmentation"
+type: software
+authors:
+  - family-names: Mapp
+    given-names: Jamal
+license: MIT
+repository-code: "https://github.com/Jamal-Mapp/efficient-transformer-cnn-medseg"
+abstract: "Project repository comparing a baseline 3D U-Net with a parameter-matched Transformer-CNN hybrid on BraTS 2020."

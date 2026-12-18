@@ -77,7 +77,7 @@ pip install -r requirements.txt
 
 This project requires Kaggle API credentials to download the dataset.
 
-In the notebook/script, replace:
+In `train_hybrid_unet.py`, replace:
 
 KAGGLE_USERNAME = "YOUR_USERNAME"  
 KAGGLE_KEY = "YOUR_KAGGLE_KEY"  
@@ -86,7 +86,7 @@ KAGGLE_KEY = "YOUR_KAGGLE_KEY"
 
 ## Usage
 
-Run the main notebook/script to:
+Run the main script `train_hybrid_unet.py` to:
 
 - Download and extract the BraTS dataset  
 - Load and preprocess MRI volumes  
@@ -140,17 +140,20 @@ This project introduces a **parameter-comparable Transformer–CNN design**, ens
 
 ## Results Summary
 
-Model | Dice | Params (M) | Time (s)
-------|------|------------|---------
-Baseline U-Net | 0.1788 | 5.602 | 0.066
-Hybrid (Param-Matched) | 0.2170 | 5.505 | 0.080
+| Model | Dice | Params (M) | Time (s) |
+|------|------|------------|---------|
+| Baseline U-Net | 0.1788 | 5.602 | 0.066 |
+| Hybrid (Param-Matched) | 0.2170 | 5.505 | 0.080 |
+
+> **Evidence class.** These values are as reported from the original run. The run outputs and logs are not stored in this repository, so the values have not been independently recomputed.
 
 ---
 
-## Report & Presentation
+## Report
 
-- final_report.pdf → Full project report  
-- final_presentation.pptx → Presentation slides  
+- [`Efficient_Transformer_CNN_Hybrid_MedSeg.pdf`](./Efficient_Transformer_CNN_Hybrid_MedSeg.pdf): project report (3 pages).
+
+The previously listed `final_report.pdf` and `final_presentation.pptx` are not included in this repository.
 
 ---
 
@@ -166,4 +169,16 @@ Hybrid (Param-Matched) | 0.2170 | 5.505 | 0.080
 
 - U-Net (Ronneberger et al., 2015)  
 - BraTS 2020 Dataset  
-- PyTorch Documentation  
+- PyTorch Documentation
+
+---
+
+## Repository Contents
+
+| File | Description |
+|------|-------------|
+| `train_hybrid_unet.py` | Training and evaluation script. It was written for Google Colab: it contains `!` shell commands and uses `/content/` paths. |
+| `Efficient_Transformer_CNN_Hybrid_MedSeg.pdf` | Project report. |
+| `requirements.txt`, `environment.yml` | Pinned dependencies. |
+| `CITATION.cff` | Citation metadata. |
+| `LICENSE` | MIT License. |
